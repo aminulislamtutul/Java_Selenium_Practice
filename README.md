@@ -12,3 +12,4 @@
 - Handle Tables
 - Date Pickers
 - Click Actions
+- Key Board Actions
