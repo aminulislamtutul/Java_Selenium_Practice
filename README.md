@@ -11,3 +11,4 @@
 - Auto Suggest Dropdown
 - Handle Tables
 - Date Pickers
+- Click Actions
