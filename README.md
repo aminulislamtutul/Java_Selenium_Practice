@@ -14,3 +14,4 @@
 - Click Actions
 - Key Board Actions
 - JavaScriptExecutor
+- Screenshot, Headless, 
