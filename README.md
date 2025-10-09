@@ -13,3 +13,4 @@
 - Date Pickers
 - Click Actions
 - Key Board Actions
+- JavaScriptExecutor
