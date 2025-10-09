@@ -15,3 +15,4 @@
 - Key Board Actions
 - JavaScriptExecutor
 - Screenshot, Headless, SSL, Ad Block, Extensions
+- Handling Broken Links
