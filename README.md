@@ -14,4 +14,4 @@
 - Click Actions
 - Key Board Actions
 - JavaScriptExecutor
-- Screenshot, Headless, SSL
+- Screenshot, Headless, SSL, Ad Block, 
