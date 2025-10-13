@@ -19,3 +19,4 @@
 - Data Driven Testing
 - Data Driven Testing With MS-Excel
 - TestNG Integration & Setup
+- TestNG Annotations
