@@ -21,3 +21,4 @@
 - TestNG Integration & Setup
 - TestNG Annotations
 - Extent Report Generation
+- POM
